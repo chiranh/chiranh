@@ -19,17 +19,6 @@
 - 🤖 **AI for data teams:** agent skills, MCP servers, agent telemetry (OpenTelemetry → BigQuery) and evaluation frameworks that measure whether a skill actually makes an agent better.
 - 🎓 **MSc Big Data Analytics** from Robert Gordon University (2026, GPA 4.0/4.0), with a distinction thesis on privacy-preserving federated recommender systems. **BSc (Hons) First Class** from the University of Kelaniya, with a Springer LNAI publication.
 
-### 📌 Projects
-
-| | |
-|---|---|
-| 🧱 **[Self-service data platform](https://chiranh.github.io/chiranh/projects/data-platform.html)** | IaC onboarding, orchestration, cloud-cost data products and an AI-enabled dev container |
-| 🧩 **[Modular skill framework for AI agents](https://chiranh.github.io/chiranh/projects/agent-skill-toolkit.html)** | ~100 agent skills for dbt, Looker and Airflow, shipped from one shared toolkit |
-| 📏 **[Evaluating AI agents & skills](https://chiranh.github.io/chiranh/projects/agent-evaluation.html)** | Lint → policy checks → LLM judges, plus a measured *Skill Lift* gate |
-| 📡 **[Observability for coding agents](https://chiranh.github.io/chiranh/projects/agent-telemetry.html)** | An MCP server that turns agent sessions into OpenTelemetry traces |
-| 🔐 **[Privacy-preserving federated recs (MSc)](https://chiranh.github.io/chiranh/projects/msc-federated-recommendations.html)** | Five EU markets, one model, no shared data, and a measured look at what still leaks |
-| 📈 **[Context-aware telecom recommender (BSc)](https://chiranh.github.io/chiranh/projects/bsc-telecom-recommender.html)** | Wide & Deep learning, published at IsAI-2021 (Springer LNAI) |
-
 ### 🧰 Toolbox
 
 **Data engineering**<br>
