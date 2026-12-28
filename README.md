@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://chiranhw.me/"><img src="https://img.shields.io/badge/Website-chiranh.github.io-4fd1c5?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://chiranhw.me/"><img src="https://img.shields.io/badge/Website-chiranhw.me-4fd1c5?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://nl.linkedin.com/in/chiran-hewawitharana"><img src="https://img.shields.io/badge/LinkedIn-chiran--hewawitharana-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/cmadusankahw"><img src="https://img.shields.io/badge/Earlier%20work-cmadusankahw-181717?style=flat-square&logo=github&logoColor=white" alt="Earlier GitHub"></a>
 </p>
